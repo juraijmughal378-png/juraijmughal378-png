@@ -233,7 +233,26 @@ class RedTeamOperator:
 ## `> graph --contributions`
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=juraijmughal378-png&theme=redical&hide_border=true&area=true&color=FF0000&line=FF0000&point=ffffff"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/breakout-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/breakout-contribution-graph.svg">
+    <img alt="Breakout contribution game" src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/breakout-contribution-graph-dark.svg">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/pacman-contribution-graph.svg">
+    <img alt="Pac-Man contribution game" src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/pacman-contribution-graph-dark.svg">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/galaga-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/galaga-contribution-graph.svg">
+    <img alt="Galaga contribution game" src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/galaga-contribution-graph-dark.svg">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/bomberman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/bomberman-contribution-graph.svg">
+    <img alt="Bomberman contribution game" src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/bomberman-contribution-graph-dark.svg">
+  </picture>
 </p>
 
 ---
