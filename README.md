@@ -5,7 +5,7 @@
 
 <!-- BANNER -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/banner.jpeg" width="55%" alt="Juraij Sadaqat Banner"/>
+  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/0b20ef2dbe8add8e06f43bd913d9b3234157360e/banner.jpeg" width="55%" alt="Juraij Sadaqat Banner"/>
 </p>
 
 <!-- TYPING ANIMATION -->
