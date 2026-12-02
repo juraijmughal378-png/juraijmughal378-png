@@ -221,12 +221,12 @@ class RedTeamOperator:
 ## `> github --stats`
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=juraijmughal378-png&show_icons=true&theme=radical&hide_border=true&border_radius=10&title_color=FF0000&icon_color=FF0000" width="48%"/>
+  <img src="https://github-readme-stats.shion.dev/api?username=juraijmughal378-png&show_icons=true&theme=radical&hide_border=true&border_radius=10&title_color=FF0000&icon_color=FF0000" width="48%"/>
   <img src="https://github-readme-streak-stats.herokuapp.com?user=juraijmughal378-png&theme=radical&hide_border=true&border_radius=10&ring=FF0000&fire=FF0000&currStreakLabel=FF0000" width="48%"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=juraijmughal378-png&layout=compact&theme=radical&hide_border=true&border_radius=10&title_color=FF0000" width="40%"/>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=juraijmughal378-png&layout=compact&theme=radical&hide_border=true&border_radius=10&title_color=FF0000" width="40%"/>
 </p>
 
 <p align="center">
@@ -242,7 +242,7 @@ class RedTeamOperator:
 ## `> trophies --display`
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=juraijmughal378-png&theme=radical&column=7&margin-w=10&no-bg=true&no-frame=true"/>
+  <img src="https://github-trophies.vercel.app/?username=juraijmughal378-png&theme=radical&column=7&margin-w=10&no-bg=true&no-frame=true"/>
 </p>
 
 ---
