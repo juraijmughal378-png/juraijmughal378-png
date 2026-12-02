@@ -185,6 +185,14 @@ class RedTeamOperator:
   <img src="https://img.shields.io/badge/OPSWAT-Introduction_to_Critical_Infrastructure_Protection_%28ICIP%29-0a0a0a?style=for-the-badge&logo=shield&logoColor=red"/>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/pacman-contribution-graph.svg">
+    <img alt="Pac-Man contribution game" src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/pacman-contribution-graph-dark.svg">
+  </picture>
+</p>
+
 ---
 
 ## `> launch game.exe`
@@ -221,6 +229,14 @@ class RedTeamOperator:
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=juraijmughal378-png&layout=compact&theme=radical&hide_border=true&border_radius=10&title_color=FF0000" width="40%"/>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/galaga-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/galaga-contribution-graph.svg">
+    <img alt="Galaga contribution game" src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/galaga-contribution-graph-dark.svg">
+  </picture>
+</p>
+
 ---
 
 ## `> trophies --display`
@@ -239,16 +255,9 @@ class RedTeamOperator:
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/breakout-contribution-graph.svg">
     <img alt="Breakout contribution game" src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/breakout-contribution-graph-dark.svg">
   </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/pacman-contribution-graph.svg">
-    <img alt="Pac-Man contribution game" src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/pacman-contribution-graph-dark.svg">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/galaga-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/galaga-contribution-graph.svg">
-    <img alt="Galaga contribution game" src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/galaga-contribution-graph-dark.svg">
-  </picture>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/bomberman-contribution-graph-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/bomberman-contribution-graph.svg">
