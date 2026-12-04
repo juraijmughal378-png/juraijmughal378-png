@@ -138,23 +138,23 @@ class RedTeamOperator:
 ## `> toolkit --list`
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Nmap-004170?style=for-the-badge&logo=nmap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/BloodHound-1a1a1a?style=for-the-badge&logo=graphql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-0a0a0a?style=for-the-badge&logo=python&logoColor=FFD700"/>
+  <img src="https://img.shields.io/badge/C++-0a0a0a?style=for-the-badge&logo=cplusplus&logoColor=FFD700"/>
+  <img src="https://img.shields.io/badge/Bash-0a0a0a?style=for-the-badge&logo=gnubash&logoColor=FFD700"/>
+  <img src="https://img.shields.io/badge/Kali_Linux-0a0a0a?style=for-the-badge&logo=kali-linux&logoColor=FFD700"/>
+  <img src="https://img.shields.io/badge/Linux-0a0a0a?style=for-the-badge&logo=linux&logoColor=FFD700"/>
+  <img src="https://img.shields.io/badge/Windows-0a0a0a?style=for-the-badge&logo=windows&logoColor=FFD700"/>
+  <img src="https://img.shields.io/badge/Burp_Suite-0a0a0a?style=for-the-badge&logo=burpsuite&logoColor=FFD700"/>
+  <img src="https://img.shields.io/badge/Wireshark-0a0a0a?style=for-the-badge&logo=wireshark&logoColor=FFD700"/>
+  <img src="https://img.shields.io/badge/Metasploit-0a0a0a?style=for-the-badge&logo=metasploit&logoColor=FFD700"/>
+  <img src="https://img.shields.io/badge/Nmap-0a0a0a?style=for-the-badge&logo=nmap&logoColor=FFD700"/>
+  <img src="https://img.shields.io/badge/BloodHound-0a0a0a?style=for-the-badge&logo=graphql&logoColor=FFD700"/>
   <img src="https://img.shields.io/badge/Mimikatz-000000?style=for-the-badge&logo=windows&logoColor=FFD700"/>
-  <img src="https://img.shields.io/badge/Responder-1a1a1a?style=for-the-badge&logo=shield&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Hashcat-FF6600?style=for-the-badge&logo=hashnode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Responder-0a0a0a?style=for-the-badge&logo=shield&logoColor=FFD700"/>
+  <img src="https://img.shields.io/badge/Hashcat-0a0a0a?style=for-the-badge&logo=hashnode&logoColor=FFD700"/>
+  <img src="https://img.shields.io/badge/Git-0a0a0a?style=for-the-badge&logo=git&logoColor=FFD700"/>
+  <img src="https://img.shields.io/badge/GitHub-0a0a0a?style=for-the-badge&logo=github&logoColor=FFD700"/>
+  <img src="https://img.shields.io/badge/VS_Code-0a0a0a?style=for-the-badge&logo=visualstudiocode&logoColor=FFD700"/>
 </p>
 
 ---
@@ -271,22 +271,22 @@ class RedTeamOperator:
 
 <p align="center">
   <a href="https://www.linkedin.com/in/juraij-sadaqat-b92a4939a" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=FFD700"/>
   </a>
   <a href="https://juraijmughal378-png.github.io/juraij-cyber-portfolio/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-0a0a0a?style=for-the-badge&logo=github&logoColor=FFD700"/>
   </a>
   <a href="https://x.com/juraijmughal_78" target="_blank">
-    <img src="https://img.shields.io/badge/X_(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white"/>
+    <img src="https://img.shields.io/badge/X_(Twitter)-0a0a0a?style=for-the-badge&logo=x&logoColor=FFD700"/>
   </a>
   <a href="https://www.instagram.com/vulnerabilityhunter_786" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Instagram-0a0a0a?style=for-the-badge&logo=instagram&logoColor=FFD700"/>
   </a>
   <a href="mailto:juraijmughal378@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Gmail-0a0a0a?style=for-the-badge&logo=gmail&logoColor=FFD700"/>
   </a>
   <a href="http://www.fiverr.com/s/K332K9Y" target="_blank">
-    <img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Fiverr-0a0a0a?style=for-the-badge&logo=fiverr&logoColor=FFD700"/>
   </a>
 </p>
 
