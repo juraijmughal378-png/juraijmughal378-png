@@ -1,6 +1,6 @@
 <!-- HEADER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:7A5C00,100:D4AF37&height=200&section=header&text=%3E_%20JURAIJ%20SADAQAT&fontSize=50&fontColor=FFD700&fontAlignY=50&desc=Red%20Team%20Operator%20%7C%20Ethical%20Hacker%20%7C%20Cyber%20Researcher&descSize=15&descAlignY=70&descColor=ffffff&animation=fadeIn" width="55%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:7A5C00,100:D4AF37&height=200&section=header&text=%3E_%20JURAIJ%20SADAQAT&fontSize=50&fontColor=FFD700&fontAlignY=50&desc=Web%20Application%20Penetration%20Tester%20%7C%20Bug%20Bounty%20Hunter%20%7C%20Security%20Tool%20Developer&descSize=15&descAlignY=70&descColor=ffffff&animation=fadeIn" width="55%"/>
 </p>
 
 <!-- BANNER -->
@@ -14,15 +14,15 @@
 
 <!-- TYPING ANIMATION -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&color=D4AF37&center=true&vCenter=true&width=650&lines=%3E+Initializing+Red+Team+Protocol...;%3E+Scanning+Target+Network...;%3E+Vulnerabilities+Found%3A+CRITICAL;%3E+Privilege+Escalation%3A+SUCCESS;%3E+Domain+Admin+Access%3A+GRANTED+%F0%9F%94%93;%3E+Detection%3A+BYPASSED+%E2%98%A0%EF%B8%8F;%3E+Think+Like+A+Hacker.+Always." alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&color=D4AF37&center=true&vCenter=true&width=650&lines=Web%20Application%20Penetration%20Tester;OWASP%20Top%2010%20%26%20API%20Security;Bug%20Bounty%20Hunter;Building%20B0LA-HUNT3R%20%E2%80%94%20proof%20before%20findings;Hunt%20the%20monsters%2C%20become%20the%20dragon." alt="Typing SVG"/>
 </p>
 
 <!-- TOP BADGES -->
 <p align="center">
-  <img src="https://img.shields.io/badge/%E2%98%A0%EF%B8%8F_Red%20Team-Operator-0a0a0a?style=for-the-badge&logo=protonvpn&logoColor=FFD700"/>
-  <img src="https://img.shields.io/badge/%F0%9F%92%80_Ethical-Hacker-0a0a0a?style=for-the-badge&logo=hackthebox&logoColor=FFD700"/>
+  <img src="https://img.shields.io/badge/%F0%9F%94%8D_Penetration-Testing-0a0a0a?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/%F0%9F%90%9B_Bug-Bounty-0a0a0a?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/%F0%9F%94%B4_Cyberster-Intern-0a0a0a?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/%F0%9F%95%B5%EF%B8%8F_OSINT-Investigator-1a1a1a?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/%F0%9F%95%B5%EF%B8%8F_OSINT-Investigator-0a0a0a?style=for-the-badge"/>
 </p>
 
 <p align="center">
@@ -42,9 +42,9 @@
 ║    ░╚════╝  ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚══════╝            ║
 ║                                                                   ║
 ║      > IDENTITY  : Juraij Sadaqat                                ║
-║      > ALIAS     : VulnerabilityHunter_786                       ║
-║      > ROLE      : Red Team Operator                             ║
-║      > STATUS    : 🔴 ONLINE — Target Always In Scope            ║
+║      > ALIAS     : Dr4g0n J                                      ║
+║      > ROLE      : Web Application Penetration Tester            ║
+║      > STATUS    : Open to freelance projects                   ║
 ║      > LOCATION  : Pakistan 🇵🇰                                  ║
 ║                                                                   ║
 ╚═══════════════════════════════════════════════════════════════════╝
@@ -55,32 +55,22 @@
 ## `> whoami`
 
 ```python
-class RedTeamOperator:
+class JuraijSadaqat:
     def __init__(self):
-        self.name        = "Juraij Sadaqat"
-        self.alias       = "VulnerabilityHunter_786"
-        self.role        = "Red Team Operator & Penetration Tester"
-        self.internship  = "Cyberster Red Team Internship"
-        self.location    = "Pakistan 🇵🇰"
-        self.email       = "juraijmughal378@gmail.com"
-        self.skills      = [
-                             "Active Directory Attacks",
-                             "Web Pentesting & Bug Hunting",
-                             "OSINT & Threat Intelligence",
-                             "Network Exploitation",
-                             "Kerberos & Credential Attacks",
-                             "Python | C++ | Bash"
-                           ]
-        self.motto       = "Every system has a weakness. Find it first."
+        self.name       = "Juraij Sadaqat"
+        self.role       = "Web Application Penetration Tester"
+        self.focus      = ["OWASP Top 10", "API Security", "BOLA / IDOR"]
+        self.background = "Red Team Intern @ Cyberster (Mar-May 2026)"
+        self.location   = "Muzaffarabad, Pakistan"
+        self.email      = "juraijmughal378@gmail.com"
+        self.toolkit    = ["Burp Suite", "Nmap", "Wireshark", "Python", "Go"]
+        self.motto      = "Hunt the monsters, become the dragon."
 
-    def current_mission(self):
-        return "Advanced Persistence & Domain Dominance"
+    def current_work(self):
+        return "Building B0LA-HUNT3R - it reports only verified findings"
 
-    def threat_level(self):
-        return "🔴 CRITICAL"
-
-    def detection_status(self):
-        return "☠️  BYPASSED — 0 Alerts Triggered"
+    def availability(self):
+        return "Open to freelance penetration testing projects"
 ```
 
 ---
@@ -91,18 +81,15 @@ class RedTeamOperator:
 
 ```diff
 ╔══════════════════════════════════════════════════════════════╗
-║  [2026-04-29 | 03:14:07]  OPERATION: DOMAIN DOMINANCE       ║
+║  [2026-04-29]  LAB EXERCISE: ACTIVE DIRECTORY ATTACK CHAIN   ║
 ╠══════════════════════════════════════════════════════════════╣
-+ [✔] RECON            → Target Mapped Successfully
-+ [✔] INITIAL ACCESS   → LLMNR/NBT-NS Poisoning Complete
-+ [✔] CREDENTIALS      → NTLMv2 Hash Captured & Cracked
-+ [✔] ESCALATION       → Domain Admin Privileges Obtained
-+ [✔] LATERAL MOVE     → All Workstations Compromised
-+ [✔] PERSISTENCE      → Golden Ticket Deployed (10yr)
-- [✘] DETECTION        → 0 Alerts Triggered
-- [✘] DEFENSE          → Fully Bypassed
++ [DONE] RECON         -> Lab network enumerated (Nmap)
++ [DONE] POISONING     -> LLMNR/NBT-NS spoofed (Responder)
++ [DONE] CREDENTIALS   -> NTLMv2 hash captured and cracked
++ [DONE] ESCALATION    -> Domain Admin in the lab domain
++ [DONE] PERSISTENCE   -> Golden Ticket forged (lab only)
 ╠══════════════════════════════════════════════════════════════╣
-║  MISSION STATUS: COMPLETE ☠️  — DOMAIN OWNED                ║
+║  EXERCISE COMPLETE - isolated lab, no production systems     ║
 ╚══════════════════════════════════════════════════════════════╝
 ```
 
@@ -127,18 +114,18 @@ class RedTeamOperator:
 
 ```
 ╔══════════════════════════════════════════════════════════╗
-║              OFFENSIVE SKILL ASSESSMENT                  ║
+║                    CORE SKILLS                           ║
 ╠══════════════════════════════════════════════════════════╣
-║  Python              ██████████████████████░░  90%  🔥  ║
-║  Linux Exploitation  ████████████████████░░░░  80%  ⚡  ║
-║  Web Pentesting      ████████████████████░░░░  80%  🌐  ║
-║  Active Directory    ████████████████████░░░░  80%  🏴  ║
-║  OSINT               ████████████████████░░░░  80%  🕵️  ║
-║  Network Security    ████████████████████░░░░  80%  🔴  ║
-║  C++ Programming     ████████████████░░░░░░░░  70%  💻  ║
-║  Bash Scripting      ████████████████░░░░░░░░  70%  ⚙️  ║
+║  Web App Pentesting  ████████████████████░░░░  80%       ║
+║  API Security        ████████████████████░░░░  80%       ║
+║  Vuln Assessment     ████████████████████░░░░  80%       ║
+║  Python              ████████████████████░░░░  80%       ║
+║  OSINT & Recon       ██████████████████░░░░░░  75%       ║
+║  Digital Forensics   █████████████████░░░░░░░  70%       ║
+║  Linux               █████████████████░░░░░░░  70%       ║
+║  C++                 ██████████████░░░░░░░░░░  60%       ║
 ╠══════════════════════════════════════════════════════════╣
-║  THREAT LEVEL: ████████████████████████  CRITICAL 🔴    ║
+║  FOCUS: Web & API security - proof with every finding    ║
 ╚══════════════════════════════════════════════════════════╝
 ```
 
@@ -208,17 +195,13 @@ class RedTeamOperator:
 
 ```
 ╔══════════════════════════════════════════════════════════════╗
-║          🎮  PLAY MY HACKER CHALLENGE GAME BELOW            ║
+║          FOUR ARCADE GAMES - LIVE ON MY CONTRIBUTION GRAPH   ║
 ╠══════════════════════════════════════════════════════════════╣
 ║                                                              ║
-║   Can you pwn the target before time runs out?               ║
+║   Pac-Man, Galaga, Breakout and Bomberman - generated        ║
+║   daily from my real GitHub contributions.                   ║
 ║                                                              ║
-║   ⏱️  TIME LIMIT  : 15:00 Minutes                           ║
-║   🎯  OBJECTIVE   : Get ROOT access                         ║
-║   🔓  DIFFICULTY  : HARD                                     ║
-║   💀  LIVES       : 1 — No second chances                   ║
-║                                                              ║
-║   🏆  HIGH SCORE : juraij_786 — 12:47 — ROOT OBTAINED ☠️   ║
+║   Scroll down: the games are spread through this profile.    ║
 ║                                                              ║
 ╚══════════════════════════════════════════════════════════════╝
 ```
@@ -306,18 +289,14 @@ class RedTeamOperator:
 ```
 ╔══════════════════════════════════════════════════════════════╗
 ║                                                              ║
-║   ☠️   "Think like a hacker.                                ║
-║         Act like a strategist.                               ║
-║         Defend like a pro."                                  ║
+║   "Think like an attacker.                                   ║
+║    Report like a professional."                              ║
 ║                                                              ║
-║   ⚡   "Every system has a weakness —                       ║
-║         find it before they do."                             ║
+║   "Every finding ships with proof -                          ║
+║    and the fix."                                             ║
 ║                                                              ║
-║   🔴   "The best defense is a deep                          ║
-║         understanding of the offense."                       ║
-║                                                              ║
-║   💀   "We don't break in. We walk through                  ║
-║         the door they left open."                            ║
+║   "Hunt the monsters,                                        ║
+║    become the dragon."                                       ║
 ║                                                              ║
 ╚══════════════════════════════════════════════════════════════╝
 ```
