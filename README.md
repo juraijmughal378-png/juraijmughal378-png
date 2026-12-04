@@ -1,16 +1,16 @@
 <!-- HEADER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:8B0000,100:FF0000&height=200&section=header&text=%3E_%20JURAIJ%20SADAQAT&fontSize=50&fontColor=FF0000&fontAlignY=50&desc=Red%20Team%20Operator%20%7C%20Ethical%20Hacker%20%7C%20Cyber%20Researcher&descSize=15&descAlignY=70&descColor=ffffff&animation=fadeIn"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:7A5C00,100:D4AF37&height=200&section=header&text=%3E_%20JURAIJ%20SADAQAT&fontSize=50&fontColor=FFD700&fontAlignY=50&desc=Red%20Team%20Operator%20%7C%20Ethical%20Hacker%20%7C%20Cyber%20Researcher&descSize=15&descAlignY=70&descColor=ffffff&animation=fadeIn"/>
 </p>
 
 <!-- BANNER -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/JURAIJ_SADAQAT__1.jpg" width="55%" alt="Juraij Sadaqat Banner"/>
+  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/gold-banner.webp" width="55%" alt="Juraij Sadaqat Banner"/>
 </p>
 
 <!-- TYPING ANIMATION -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&color=FF0000&center=true&vCenter=true&width=650&lines=%3E+Initializing+Red+Team+Protocol...;%3E+Scanning+Target+Network...;%3E+Vulnerabilities+Found%3A+CRITICAL;%3E+Privilege+Escalation%3A+SUCCESS;%3E+Domain+Admin+Access%3A+GRANTED+%F0%9F%94%93;%3E+Detection%3A+BYPASSED+%E2%98%A0%EF%B8%8F;%3E+Think+Like+A+Hacker.+Always." alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&color=D4AF37&center=true&vCenter=true&width=650&lines=%3E+Initializing+Red+Team+Protocol...;%3E+Scanning+Target+Network...;%3E+Vulnerabilities+Found%3A+CRITICAL;%3E+Privilege+Escalation%3A+SUCCESS;%3E+Domain+Admin+Access%3A+GRANTED+%F0%9F%94%93;%3E+Detection%3A+BYPASSED+%E2%98%A0%EF%B8%8F;%3E+Think+Like+A+Hacker.+Always." alt="Typing SVG"/>
 </p>
 
 <!-- TOP BADGES -->
