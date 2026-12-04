@@ -1,105 +1,27 @@
-<!-- HEADER -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:7A5C00,100:D4AF37&height=200&section=header&text=%3E_%20JURAIJ%20SADAQAT&fontSize=50&fontColor=FFD700&fontAlignY=50&desc=Web%20Application%20Penetration%20Tester%20%7C%20Bug%20Bounty%20Hunter%20%7C%20Security%20Tool%20Developer&descSize=15&descAlignY=70&descColor=ffffff&animation=fadeIn" width="55%"/>
-</p>
-
 <!-- BANNER -->
 <p align="center">
   <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/gold-banner-v2.webp" width="55%" alt="Juraij Sadaqat Banner"/>
 </p>
 
-<p align="center">
-  <b>Available for web application penetration testing — <a href="https://www.fiverr.com/s/K332K9Y">Order on Fiverr</a></b>
-</p>
+# Juraij Sadaqat
 
-Hi, I'm **Juraij Sadaqat** — a web application penetration tester and bug bounty hunter from Pakistan. I specialise in the flaws automated scanners miss: broken access control (BOLA/IDOR), weak authentication and data leaking through APIs. My rule is simple — no finding without proof, and every report includes the fix.
+**Web Application Penetration Tester · Bug Bounty Hunter · Security Tool Developer**
+Muzaffarabad, Pakistan
 
-<!-- TYPING ANIMATION -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&color=D4AF37&center=true&vCenter=true&width=650&lines=Web%20Application%20Penetration%20Tester;OWASP%20Top%2010%20%26%20API%20Security;Bug%20Bounty%20Hunter;Building%20B0LA-HUNT3R%20%E2%80%94%20proof%20before%20findings;Hunt%20the%20monsters%2C%20become%20the%20dragon." alt="Typing SVG"/>
-</p>
+Hi, I'm Juraij — a web application penetration tester and bug bounty hunter from Pakistan. I specialise in the flaws automated scanners miss: broken access control (BOLA/IDOR), weak authentication and data leaking through APIs. My rule is simple — no finding without proof, and every report includes the fix.
 
-<!-- TOP BADGES -->
-<p align="center">
-  <img src="https://img.shields.io/badge/%F0%9F%94%8D_Penetration-Testing-0a0a0a?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/%F0%9F%90%9B_Bug-Bounty-0a0a0a?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/%F0%9F%94%B4_Cyberster-Intern-0a0a0a?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/%F0%9F%95%B5%EF%B8%8F_OSINT-Investigator-0a0a0a?style=for-the-badge"/>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=juraijmughal378-png&color=FFD700&style=for-the-badge&label=PROFILE+VIEWS"/>
-</p>
+**Available for freelance projects** — [Order on Fiverr](http://www.fiverr.com/s/K332K9Y) · [Portfolio](https://juraijmughal378-png.github.io/juraij-cyber-portfolio/)
 
 ---
 
-```
-╔═══════════════════════════════════════════════════════════════════╗
-║                                                                   ║
-║    ░░░░░██╗██╗   ██╗██████╗  █████╗ ██╗     ██╗░░░░░            ║
-║    ░░░░░██║██║   ██║██╔══██╗██╔══██╗██║     ██║░░░░░            ║
-║    ░░░░░██║██║   ██║██████╔╝███████║██║     ██║░░░░░            ║
-║    ██╗░░██║██║   ██║██╔══██╗██╔══██║██║     ██║░░██╗            ║
-║    ╚█████╔╝╚██████╔╝██║  ██║██║  ██║███████╗███████║            ║
-║    ░╚════╝  ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚══════╝            ║
-║                                                                   ║
-║      > IDENTITY  : Juraij Sadaqat                                ║
-║      > ALIAS     : Dr4g0n J                                      ║
-║      > ROLE      : Web Application Penetration Tester            ║
-║      > STATUS    : Open to freelance projects                   ║
-║      > LOCATION  : Pakistan 🇵🇰                                  ║
-║                                                                   ║
-╚═══════════════════════════════════════════════════════════════════╝
-```
+## What I do
 
----
+- **Web application penetration testing** — the OWASP Top 10, tested manually, not just scanned
+- **API security testing** — BOLA/IDOR, broken authentication, JWT issues, excessive data exposure
+- **Vulnerability assessment** — a written report for every engagement: proof of each finding, and how to fix it
+- **Digital forensics** — PCAP analysis and artefact examination with Autopsy, NetworkMiner and JADX
 
-## `> whoami`
-
-```python
-class JuraijSadaqat:
-    """Web application penetration tester - proof before findings."""
-
-    def __init__(self):
-        self.name       = "Juraij Sadaqat"
-        self.role       = "Web Application Penetration Tester"
-        self.focus      = ["OWASP Top 10", "API Security", "BOLA / IDOR"]
-        self.background = "Red Team Intern @ Cyberster (Mar-May 2026)"
-        self.location   = "Muzaffarabad, Pakistan"
-        self.email      = "juraijmughal378@gmail.com"
-        self.toolkit    = ["Burp Suite", "Nmap", "Wireshark", "Python", "Go"]
-        self.motto      = "Hunt the monsters, become the dragon."
-
-    def current_work(self):
-        return "Building B0LA-HUNT3R - it reports only verified findings"
-
-    def availability(self):
-        return "Open to freelance penetration testing projects"
-```
-
----
-
-## `> cat breach_log.txt`
-
-> 🏴 **Lab & CTF operations log** — practice environments only (Cyberster internship labs and CTF ranges).
-
-```diff
-╔══════════════════════════════════════════════════════════════╗
-║  [2026-04-29]  LAB EXERCISE: ACTIVE DIRECTORY ATTACK CHAIN   ║
-╠══════════════════════════════════════════════════════════════╣
-+ [DONE] RECON         -> Lab network enumerated (Nmap)
-+ [DONE] POISONING     -> LLMNR/NBT-NS spoofed (Responder)
-+ [DONE] CREDENTIALS   -> NTLMv2 hash captured and cracked
-+ [DONE] ESCALATION    -> Domain Admin in the lab domain
-+ [DONE] PERSISTENCE   -> Golden Ticket forged (lab only)
-╠══════════════════════════════════════════════════════════════╣
-║  EXERCISE COMPLETE - isolated lab, no production systems     ║
-╚══════════════════════════════════════════════════════════════╝
-```
-
----
-
-## `> ls projects/`
+## Projects
 
 | 🗂️ Project | 📄 Description | 🔰 Status |
 |---|---|---|
@@ -112,50 +34,19 @@ class JuraijSadaqat:
 | 📝 **SQL Injection Simulator** | A deliberately vulnerable practice app for learning SQL injection safely | ✅ Deployed |
 | 🖥️ **Snake Terminal Game** | Snake in the terminal, written in Python just for fun | ✅ Deployed |
 
----
+## Skills
 
-## `> skill --scan --output=visual`
+- **Web & API security:** OWASP Top 10, BOLA/IDOR, broken authentication, JWT issues
+- **Tools:** Burp Suite, Nmap, Metasploit, Wireshark, SQLMap
+- **Recon & OSINT:** subdomain enumeration, Shodan, theHarvester
+- **Digital forensics:** Autopsy, NetworkMiner, JADX
+- **Languages:** Python, Go, C++, Bash
 
-```
-╔══════════════════════════════════════════════════════════╗
-║                    CORE SKILLS                           ║
-╠══════════════════════════════════════════════════════════╣
-║  Web App Pentesting  ████████████████████░░░░  80%  🌐    ║
-║  API Security        ████████████████████░░░░  80%  🔌    ║
-║  Vuln Assessment     ████████████████████░░░░  80%  🔍    ║
-║  Python              ████████████████████░░░░  80%  🐍    ║
-║  OSINT & Recon       ██████████████████░░░░░░  75%  🕵️   ║
-║  Digital Forensics   █████████████████░░░░░░░  70%  🧪    ║
-║  Linux               █████████████████░░░░░░░  70%  🐧    ║
-║  C++                 ██████████████░░░░░░░░░░  60%  💻    ║
-╠══════════════════════════════════════════════════════════╣
-║  FOCUS: Web & API security - proof with every finding    ║
-╚══════════════════════════════════════════════════════════╝
-```
+## Background
 
----
+Red Team Intern at **Cyberster** (March–May 2026) — Active Directory attack exercises in an isolated lab, including LLMNR poisoning, NTLMv2 capture and Kerberos attacks, alongside web penetration testing practice. CTF player. In December 2026 I reported security misconfigurations on a university website to **PKCERT** through its Vulnerability Disclosure Program; the case is in remediation.
 
-## `> toolkit --list`
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-0a0a0a?style=for-the-badge&logo=python&logoColor=FFD700"/>
-  <img src="https://img.shields.io/badge/C++-0a0a0a?style=for-the-badge&logo=cplusplus&logoColor=FFD700"/>
-  <img src="https://img.shields.io/badge/Bash-0a0a0a?style=for-the-badge&logo=gnubash&logoColor=FFD700"/>
-  <img src="https://img.shields.io/badge/Kali_Linux-0a0a0a?style=for-the-badge&logo=kali-linux&logoColor=FFD700"/>
-  <img src="https://img.shields.io/badge/Linux-0a0a0a?style=for-the-badge&logo=linux&logoColor=FFD700"/>
-  <img src="https://img.shields.io/badge/Windows-0a0a0a?style=for-the-badge&logo=windows&logoColor=FFD700"/>
-  <img src="https://img.shields.io/badge/Burp_Suite-0a0a0a?style=for-the-badge&logo=burpsuite&logoColor=FFD700"/>
-  <img src="https://img.shields.io/badge/Wireshark-0a0a0a?style=for-the-badge&logo=wireshark&logoColor=FFD700"/>
-  <img src="https://img.shields.io/badge/Metasploit-0a0a0a?style=for-the-badge&logo=metasploit&logoColor=FFD700"/>
-  <img src="https://img.shields.io/badge/Nmap-0a0a0a?style=for-the-badge&logo=nmap&logoColor=FFD700"/>
-  <img src="https://img.shields.io/badge/BloodHound-0a0a0a?style=for-the-badge&logo=graphql&logoColor=FFD700"/>
-  <img src="https://img.shields.io/badge/Mimikatz-000000?style=for-the-badge&logo=windows&logoColor=FFD700"/>
-  <img src="https://img.shields.io/badge/Responder-0a0a0a?style=for-the-badge&logo=shield&logoColor=FFD700"/>
-  <img src="https://img.shields.io/badge/Hashcat-0a0a0a?style=for-the-badge&logo=hashnode&logoColor=FFD700"/>
-  <img src="https://img.shields.io/badge/Git-0a0a0a?style=for-the-badge&logo=git&logoColor=FFD700"/>
-  <img src="https://img.shields.io/badge/GitHub-0a0a0a?style=for-the-badge&logo=github&logoColor=FFD700"/>
-  <img src="https://img.shields.io/badge/VS_Code-0a0a0a?style=for-the-badge&logo=visualstudiocode&logoColor=FFD700"/>
-</p>
+Currently building **B0LA-HUNT3R**, my verification-first BOLA testing agent, and studying BSCS at the University of Azad Jammu and Kashmir.
 
 ---
 
@@ -195,30 +86,7 @@ class JuraijSadaqat:
 
 ---
 
-## `> launch game.exe`
-
-```
-╔══════════════════════════════════════════════════════════════╗
-║          🎮  THE CONTRIBUTION ARCADE                          ║
-╠══════════════════════════════════════════════════════════════╣
-║                                                              ║
-║   Four arcade classics run on this profile - Pac-Man,        ║
-║   Galaga, Breakout and Bomberman - regenerated daily         ║
-║   from my real GitHub contributions.                         ║
-║                                                              ║
-║   🎯  Pac-Man      -> after the certificates                  ║
-║   🚀  Galaga       -> after the stats                         ║
-║   🧱  Breakout     -> in the contribution graph               ║
-║   💣  Bomberman    -> closing the graph section               ║
-║                                                              ║
-╚══════════════════════════════════════════════════════════════╝
-```
-
-> 🔴 **Try [HackTheBox](https://www.hackthebox.com) or [TryHackMe](https://tryhackme.com) for real challenges!**
-
----
-
-## `> github --stats`
+## GitHub stats
 
 <p align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=juraijmughal378-png&show_icons=true&hide_border=true&border_radius=10&bg_color=0A0A0A&title_color=D4AF37&icon_color=D4AF37&text_color=D6D6D6" width="48%"/>
@@ -229,96 +97,10 @@ class JuraijSadaqat:
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=juraijmughal378-png&layout=compact&hide_border=true&border_radius=10&bg_color=0A0A0A&title_color=D4AF37&text_color=D6D6D6" width="40%"/>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/galaga-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/galaga-contribution-graph.svg">
-    <img alt="Galaga contribution game" src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/galaga-contribution-graph-dark.svg">
-  </picture>
-</p>
-
 ---
 
-## `> trophies --display`
+## Contact
 
-<p align="center">
-  <img src="https://github-trophies.vercel.app/?username=juraijmughal378-png&theme=darkhub&column=7&margin-w=10&no-bg=true&no-frame=true"/>
-</p>
+[LinkedIn](https://www.linkedin.com/in/juraij-sadaqat-b92a4939a) · [Portfolio](https://juraijmughal378-png.github.io/juraij-cyber-portfolio/) · [X](https://x.com/juraijmughal_78) · [Instagram](https://www.instagram.com/vulnerabilityhunter_786) · [Email](mailto:juraijmughal378@gmail.com) · [Fiverr](http://www.fiverr.com/s/K332K9Y)
 
----
-
-## `> graph --contributions`
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/breakout-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/breakout-contribution-graph.svg">
-    <img alt="Breakout contribution game" src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/breakout-contribution-graph-dark.svg">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/bomberman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/bomberman-contribution-graph.svg">
-    <img alt="Bomberman contribution game" src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/bomberman-contribution-graph-dark.svg">
-  </picture>
-</p>
-
----
-
-## `> connect --social`
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/juraij-sadaqat-b92a4939a" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=FFD700"/>
-  </a>
-  <a href="https://juraijmughal378-png.github.io/juraij-cyber-portfolio/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0a0a0a?style=for-the-badge&logo=github&logoColor=FFD700"/>
-  </a>
-  <a href="https://x.com/juraijmughal_78" target="_blank">
-    <img src="https://img.shields.io/badge/X_(Twitter)-0a0a0a?style=for-the-badge&logo=x&logoColor=FFD700"/>
-  </a>
-  <a href="https://www.instagram.com/vulnerabilityhunter_786" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-0a0a0a?style=for-the-badge&logo=instagram&logoColor=FFD700"/>
-  </a>
-  <a href="mailto:juraijmughal378@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-0a0a0a?style=for-the-badge&logo=gmail&logoColor=FFD700"/>
-  </a>
-  <a href="http://www.fiverr.com/s/K332K9Y" target="_blank">
-    <img src="https://img.shields.io/badge/Fiverr-0a0a0a?style=for-the-badge&logo=fiverr&logoColor=FFD700"/>
-  </a>
-</p>
-
----
-
-## `> mindset.exe`
-
-```
-╔══════════════════════════════════════════════════════════════╗
-║                                                              ║
-║   🎯  "Think like an attacker.                                ║
-║        Report like a professional."                          ║
-║                                                              ║
-║   ⚡  "Every finding ships with proof -                       ║
-║        and the fix."                                         ║
-║                                                              ║
-║   🛡️   "Tools change. The method does not:                   ║
-║        recon, verify, report."                               ║
-║                                                              ║
-║   🐉  "Hunt the monsters,                                     ║
-║        become the dragon."                                   ║
-║                                                              ║
-╚══════════════════════════════════════════════════════════════╝
-```
-
----
-
-<!-- FOOTER -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4AF37,50:7A5C00,100:000000&height=120&section=footer"/>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=juraijmughal378-png&color=FFD700&style=for-the-badge&label=PROFILE+VIEWS"/>
-</p>
+*Hunt the monsters, become the dragon.*
