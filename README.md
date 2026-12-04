@@ -8,6 +8,10 @@
   <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/gold-banner-v2.webp" width="55%" alt="Juraij Sadaqat Banner"/>
 </p>
 
+<p align="center">
+  <b>Available for web application penetration testing — <a href="https://www.fiverr.com/s/K332K9Y">Order on Fiverr</a></b>
+</p>
+
 <!-- TYPING ANIMATION -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&color=D4AF37&center=true&vCenter=true&width=650&lines=%3E+Initializing+Red+Team+Protocol...;%3E+Scanning+Target+Network...;%3E+Vulnerabilities+Found%3A+CRITICAL;%3E+Privilege+Escalation%3A+SUCCESS;%3E+Domain+Admin+Access%3A+GRANTED+%F0%9F%94%93;%3E+Detection%3A+BYPASSED+%E2%98%A0%EF%B8%8F;%3E+Think+Like+A+Hacker.+Always." alt="Typing SVG"/>
@@ -83,6 +87,8 @@ class RedTeamOperator:
 
 ## `> cat breach_log.txt`
 
+> 🏴 **Lab & CTF operations log** — practice environments only (Cyberster internship labs and CTF ranges).
+
 ```diff
 ╔══════════════════════════════════════════════════════════════╗
 ║  [2026-04-29 | 03:14:07]  OPERATION: DOMAIN DOMINANCE       ║
@@ -106,6 +112,9 @@ class RedTeamOperator:
 
 | 🗂️ Project | 📄 Description | 🔰 Status |
 |---|---|---|
+| 🐉 **[B0LA-HUNT3R](https://github.com/juraijmughal378-png/b0la-hunt3r)** | Verification-first BOLA / access-control testing agent — [DOI: 10.5281/zenodo.24779286](https://doi.org/10.5281/zenodo.24779286) | 🚧 In Development |
+| 🛡️ **[HTTP Auditor Ultra](https://github.com/juraijmughal378-png/http-auditor-ultra)** | Website security, headers, TLS & CVE auditor — v5.3.0 — [DOI: 10.5281/zenodo.24779166](https://doi.org/10.5281/zenodo.24779166) | ✅ Deployed |
+| 🔍 **[Recon Toolkit](https://github.com/juraijmughal378-png/recon-toolkit)** | Automated OSINT & attack surface mapper — v2.0.0 — [DOI: 10.5281/zenodo.24779229](https://doi.org/10.5281/zenodo.24779229) | ✅ Deployed |
 | 🔐 **Student Management System** | Python & Web automation for student management | ✅ Deployed |
 | 🧠 **Adaptive Security Analyzer** | Anomaly detection & adaptive security evaluation | ✅ Deployed |
 | 🌐 **Network Enumeration Tool** | Active network scanning & vulnerability discovery | ✅ Deployed |
