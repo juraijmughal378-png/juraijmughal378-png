@@ -58,6 +58,8 @@ Hi, I'm **Juraij Sadaqat** — a web application penetration tester and bug boun
 
 ```python
 class JuraijSadaqat:
+    """Web application penetration tester - proof before findings."""
+
     def __init__(self):
         self.name       = "Juraij Sadaqat"
         self.role       = "Web Application Penetration Tester"
@@ -115,13 +117,20 @@ class JuraijSadaqat:
 ## `> skill --scan --output=visual`
 
 ```
-WHAT I WORK WITH
-
-Web & API security : OWASP Top 10, BOLA / IDOR, broken auth, JWT issues
-Testing tools      : Burp Suite, Nmap, Metasploit, Wireshark, SQLMap
-Recon & OSINT      : Subdomain enumeration, Shodan, theHarvester
-Digital forensics  : Autopsy, NetworkMiner, JADX
-Languages          : Python, Go, C++, Bash
+╔══════════════════════════════════════════════════════════╗
+║                    CORE SKILLS                           ║
+╠══════════════════════════════════════════════════════════╣
+║  Web App Pentesting  ████████████████████░░░░  80%  🌐    ║
+║  API Security        ████████████████████░░░░  80%  🔌    ║
+║  Vuln Assessment     ████████████████████░░░░  80%  🔍    ║
+║  Python              ████████████████████░░░░  80%  🐍    ║
+║  OSINT & Recon       ██████████████████░░░░░░  75%  🕵️   ║
+║  Digital Forensics   █████████████████░░░░░░░  70%  🧪    ║
+║  Linux               █████████████████░░░░░░░  70%  🐧    ║
+║  C++                 ██████████████░░░░░░░░░░  60%  💻    ║
+╠══════════════════════════════════════════════════════════╣
+║  FOCUS: Web & API security - proof with every finding    ║
+╚══════════════════════════════════════════════════════════╝
 ```
 
 ---
@@ -190,13 +199,17 @@ Languages          : Python, Go, C++, Bash
 
 ```
 ╔══════════════════════════════════════════════════════════════╗
-║          FOUR ARCADE GAMES - LIVE ON MY CONTRIBUTION GRAPH   ║
+║          🎮  THE CONTRIBUTION ARCADE                          ║
 ╠══════════════════════════════════════════════════════════════╣
 ║                                                              ║
-║   Pac-Man, Galaga, Breakout and Bomberman - generated        ║
-║   daily from my real GitHub contributions.                   ║
+║   Four arcade classics run on this profile - Pac-Man,        ║
+║   Galaga, Breakout and Bomberman - regenerated daily         ║
+║   from my real GitHub contributions.                         ║
 ║                                                              ║
-║   Scroll down: the games are spread through this profile.    ║
+║   🎯  Pac-Man      -> after the certificates                  ║
+║   🚀  Galaga       -> after the stats                         ║
+║   🧱  Breakout     -> in the contribution graph               ║
+║   💣  Bomberman    -> closing the graph section               ║
 ║                                                              ║
 ╚══════════════════════════════════════════════════════════════╝
 ```
@@ -284,14 +297,17 @@ Languages          : Python, Go, C++, Bash
 ```
 ╔══════════════════════════════════════════════════════════════╗
 ║                                                              ║
-║   "Think like an attacker.                                   ║
-║    Report like a professional."                              ║
+║   🎯  "Think like an attacker.                                ║
+║        Report like a professional."                          ║
 ║                                                              ║
-║   "Every finding ships with proof -                          ║
-║    and the fix."                                             ║
+║   ⚡  "Every finding ships with proof -                       ║
+║        and the fix."                                         ║
 ║                                                              ║
-║   "Hunt the monsters,                                        ║
-║    become the dragon."                                       ║
+║   🛡️   "Tools change. The method does not:                   ║
+║        recon, verify, report."                               ║
+║                                                              ║
+║   🐉  "Hunt the monsters,                                     ║
+║        become the dragon."                                   ║
 ║                                                              ║
 ╚══════════════════════════════════════════════════════════════╝
 ```
