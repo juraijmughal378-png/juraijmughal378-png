@@ -15,8 +15,8 @@
 Hi, I'm **Juraij Sadaqat** — a web application penetration tester and bug bounty hunter from Pakistan. I specialise in the flaws automated scanners miss: broken access control (BOLA/IDOR), weak authentication and data leaking through APIs. My rule is simple — no finding without proof, and every report includes the fix.
 
 <p align="center">
-  <a href="https://juraijmughal378-png.github.io/juraij-cyber-portfolio/"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/card-portfolio.webp" width="32%"/></a>
-  <a href="https://github.com/juraijmughal378-png/b0la-hunt3r"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/card-bola.webp" width="32%"/></a>
+  <a href="https://juraijmughal378-png.github.io/juraij-cyber-portfolio/"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/btn-portfolio.svg" width="32%"/></a>
+  <a href="https://github.com/juraijmughal378-png/b0la-hunt3r"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/btn-bola.svg" width="32%"/></a>
   <a href="http://www.fiverr.com/s/K332K9Y"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/btn-fiverr.svg" width="32%"/></a>
 </p>
 
@@ -109,10 +109,6 @@ class JuraijSadaqat:
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/divider-gold.svg" width="100%"/>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/panel-hero.webp" width="100%"/>
 </p>
 
 <p align="center">
