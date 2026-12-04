@@ -5,7 +5,7 @@
 
 <!-- BANNER -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/gold-banner.webp" width="55%" alt="Juraij Sadaqat Banner"/>
+  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/gold-banner-v2.webp" width="55%" alt="Juraij Sadaqat Banner"/>
 </p>
 
 <!-- TYPING ANIMATION -->
@@ -15,14 +15,14 @@
 
 <!-- TOP BADGES -->
 <p align="center">
-  <img src="https://img.shields.io/badge/%E2%98%A0%EF%B8%8F_Red%20Team-Operator-FF0000?style=for-the-badge&logo=protonvpn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/%F0%9F%92%80_Ethical-Hacker-0a0a0a?style=for-the-badge&logo=hackthebox&logoColor=red"/>
-  <img src="https://img.shields.io/badge/%F0%9F%94%B4_Cyberster-Intern-8B0000?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/%E2%98%A0%EF%B8%8F_Red%20Team-Operator-0a0a0a?style=for-the-badge&logo=protonvpn&logoColor=FFD700"/>
+  <img src="https://img.shields.io/badge/%F0%9F%92%80_Ethical-Hacker-0a0a0a?style=for-the-badge&logo=hackthebox&logoColor=FFD700"/>
+  <img src="https://img.shields.io/badge/%F0%9F%94%B4_Cyberster-Intern-0a0a0a?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/%F0%9F%95%B5%EF%B8%8F_OSINT-Investigator-1a1a1a?style=for-the-badge"/>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=juraijmughal378-png&color=red&style=for-the-badge&label=PROFILE+VIEWS"/>
+  <img src="https://komarev.com/ghpvc/?username=juraijmughal378-png&color=FFD700&style=for-the-badge&label=PROFILE+VIEWS"/>
 </p>
 
 ---
@@ -148,9 +148,9 @@ class RedTeamOperator:
   <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
   <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white"/>
   <img src="https://img.shields.io/badge/Nmap-004170?style=for-the-badge&logo=nmap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/BloodHound-8B0000?style=for-the-badge&logo=graphql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Mimikatz-000000?style=for-the-badge&logo=windows&logoColor=red"/>
-  <img src="https://img.shields.io/badge/Responder-FF0000?style=for-the-badge&logo=shield&logoColor=white"/>
+  <img src="https://img.shields.io/badge/BloodHound-1a1a1a?style=for-the-badge&logo=graphql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Mimikatz-000000?style=for-the-badge&logo=windows&logoColor=FFD700"/>
+  <img src="https://img.shields.io/badge/Responder-1a1a1a?style=for-the-badge&logo=shield&logoColor=white"/>
   <img src="https://img.shields.io/badge/Hashcat-FF6600?style=for-the-badge&logo=hashnode&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
@@ -221,12 +221,12 @@ class RedTeamOperator:
 ## `> github --stats`
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=juraijmughal378-png&show_icons=true&theme=radical&hide_border=true&border_radius=10&title_color=FF0000&icon_color=FF0000" width="48%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=juraijmughal378-png&theme=radical&hide_border=true&border_radius=10&ring=FF0000&fire=FF0000&currStreakLabel=FF0000" width="48%"/>
+  <img src="https://github-readme-stats.shion.dev/api?username=juraijmughal378-png&show_icons=true&hide_border=true&border_radius=10&bg_color=0A0A0A&title_color=D4AF37&icon_color=D4AF37&text_color=D6D6D6" width="48%"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=juraijmughal378-png&hide_border=true&border_radius=10&background=0A0A0A&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&currStreakNum=D4AF37&sideNums=FFFFFF&sideLabels=D6D6D6&dates=9E9E9E" width="48%"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=juraijmughal378-png&layout=compact&theme=radical&hide_border=true&border_radius=10&title_color=FF0000" width="40%"/>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=juraijmughal378-png&layout=compact&hide_border=true&border_radius=10&bg_color=0A0A0A&title_color=D4AF37&text_color=D6D6D6" width="40%"/>
 </p>
 
 <p align="center">
@@ -242,7 +242,7 @@ class RedTeamOperator:
 ## `> trophies --display`
 
 <p align="center">
-  <img src="https://github-trophies.vercel.app/?username=juraijmughal378-png&theme=radical&column=7&margin-w=10&no-bg=true&no-frame=true"/>
+  <img src="https://github-trophies.vercel.app/?username=juraijmughal378-png&theme=darkhub&column=7&margin-w=10&no-bg=true&no-frame=true"/>
 </p>
 
 ---
@@ -274,7 +274,7 @@ class RedTeamOperator:
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://juraijmughal378-png.github.io/juraij-cyber-portfolio/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-FF0000?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Portfolio-0a0a0a?style=for-the-badge&logo=github&logoColor=FFD700"/>
   </a>
   <a href="https://x.com/juraijmughal_78" target="_blank">
     <img src="https://img.shields.io/badge/X_(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white"/>
@@ -317,9 +317,9 @@ class RedTeamOperator:
 
 <!-- FOOTER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0000,50:8B0000,100:000000&height=120&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4AF37,50:7A5C00,100:000000&height=120&section=footer"/>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=juraijmughal378-png&color=red&style=for-the-badge&label=PROFILE+VIEWS"/>
+  <img src="https://komarev.com/ghpvc/?username=juraijmughal378-png&color=FFD700&style=for-the-badge&label=PROFILE+VIEWS"/>
 </p>
