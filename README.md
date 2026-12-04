@@ -14,6 +14,12 @@
 
 Hi, I'm **Juraij Sadaqat** — a web application penetration tester and bug bounty hunter from Pakistan. I specialise in the flaws automated scanners miss: broken access control (BOLA/IDOR), weak authentication and data leaking through APIs. My rule is simple — no finding without proof, and every report includes the fix.
 
+<p align="center">
+  <a href="https://juraijmughal378-png.github.io/juraij-cyber-portfolio/"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/btn-portfolio.svg" width="32%"/></a>
+  <a href="https://github.com/juraijmughal378-png/b0la-hunt3r"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/btn-bola.svg" width="32%"/></a>
+  <a href="http://www.fiverr.com/s/K332K9Y"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/btn-fiverr.svg" width="32%"/></a>
+</p>
+
 <!-- TYPING ANIMATION -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&color=D4AF37&center=true&vCenter=true&width=650&lines=Web%20Application%20Penetration%20Tester;OWASP%20Top%2010%20%26%20API%20Security;Bug%20Bounty%20Hunter;Building%20B0LA-HUNT3R%20%E2%80%94%20proof%20before%20findings;Hunt%20the%20monsters%2C%20become%20the%20dragon." alt="Typing SVG"/>
@@ -52,9 +58,13 @@ Hi, I'm **Juraij Sadaqat** — a web application penetration tester and bug boun
 ╚═══════════════════════════════════════════════════════════════════╝
 ```
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/divider-gold.svg" width="100%"/>
+</p>
 
-## `> whoami`
+<p align="center">
+  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/title-whoami.svg" width="100%"/>
+</p>
 
 ```python
 class JuraijSadaqat:
@@ -97,9 +107,13 @@ class JuraijSadaqat:
 ╚══════════════════════════════════════════════════════════════╝
 ```
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/divider-gold.svg" width="100%"/>
+</p>
 
-## `> ls projects/`
+<p align="center">
+  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/title-projects.svg" width="100%"/>
+</p>
 
 | 🗂️ Project | 📄 Description | 🔰 Status |
 |---|---|---|
@@ -112,9 +126,13 @@ class JuraijSadaqat:
 | 📝 **SQL Injection Simulator** | A deliberately vulnerable practice app for learning SQL injection safely | ✅ Deployed |
 | 🖥️ **Snake Terminal Game** | Snake in the terminal, written in Python just for fun | ✅ Deployed |
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/divider-gold.svg" width="100%"/>
+</p>
 
-## `> skill --scan --output=visual`
+<p align="center">
+  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/title-skills.svg" width="100%"/>
+</p>
 
 ```
 ╔══════════════════════════════════════════════════════════╗
@@ -135,7 +153,9 @@ class JuraijSadaqat:
 
 ---
 
-## `> toolkit --list`
+<p align="center">
+  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/title-toolkit.svg" width="100%"/>
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-0a0a0a?style=for-the-badge&logo=python&logoColor=FFD700"/>
@@ -216,9 +236,13 @@ class JuraijSadaqat:
 
 > 🔴 **Try [HackTheBox](https://www.hackthebox.com) or [TryHackMe](https://tryhackme.com) for real challenges!**
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/divider-gold.svg" width="100%"/>
+</p>
 
-## `> github --stats`
+<p align="center">
+  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/title-stats.svg" width="100%"/>
+</p>
 
 <p align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=juraijmughal378-png&show_icons=true&hide_border=true&border_radius=10&bg_color=0A0A0A&title_color=D4AF37&icon_color=D4AF37&text_color=D6D6D6" width="48%"/>
@@ -265,9 +289,13 @@ class JuraijSadaqat:
   </picture>
 </p>
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/divider-gold.svg" width="100%"/>
+</p>
 
-## `> connect --social`
+<p align="center">
+  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/title-connect.svg" width="100%"/>
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/juraij-sadaqat-b92a4939a" target="_blank">
@@ -290,7 +318,9 @@ class JuraijSadaqat:
   </a>
 </p>
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/divider-gold.svg" width="100%"/>
+</p>
 
 ## `> mindset.exe`
 
