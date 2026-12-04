@@ -12,6 +12,8 @@
   <b>Available for web application penetration testing — <a href="https://www.fiverr.com/s/K332K9Y">Order on Fiverr</a></b>
 </p>
 
+Hi, I'm **Juraij Sadaqat** — a web application penetration tester and bug bounty hunter from Pakistan. I specialise in the flaws automated scanners miss: broken access control (BOLA/IDOR), weak authentication and data leaking through APIs. My rule is simple — no finding without proof, and every report includes the fix.
+
 <!-- TYPING ANIMATION -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&color=D4AF37&center=true&vCenter=true&width=650&lines=Web%20Application%20Penetration%20Tester;OWASP%20Top%2010%20%26%20API%20Security;Bug%20Bounty%20Hunter;Building%20B0LA-HUNT3R%20%E2%80%94%20proof%20before%20findings;Hunt%20the%20monsters%2C%20become%20the%20dragon." alt="Typing SVG"/>
@@ -99,34 +101,27 @@ class JuraijSadaqat:
 
 | 🗂️ Project | 📄 Description | 🔰 Status |
 |---|---|---|
-| 🐉 **[B0LA-HUNT3R](https://github.com/juraijmughal378-png/b0la-hunt3r)** | Verification-first BOLA / access-control testing agent — [DOI: 10.5281/zenodo.24779286](https://doi.org/10.5281/zenodo.24779286) | 🚧 In Development |
-| 🛡️ **[HTTP Auditor Ultra](https://github.com/juraijmughal378-png/http-auditor-ultra)** | Website security, headers, TLS & CVE auditor — v5.3.0 — [DOI: 10.5281/zenodo.24779166](https://doi.org/10.5281/zenodo.24779166) | ✅ Deployed |
-| 🔍 **[Recon Toolkit](https://github.com/juraijmughal378-png/recon-toolkit)** | Automated OSINT & attack surface mapper — v2.0.0 — [DOI: 10.5281/zenodo.24779229](https://doi.org/10.5281/zenodo.24779229) | ✅ Deployed |
-| 🔐 **Student Management System** | Python & Web automation for student management | ✅ Deployed |
-| 🧠 **Adaptive Security Analyzer** | Anomaly detection & adaptive security evaluation | ✅ Deployed |
-| 🌐 **Network Enumeration Tool** | Active network scanning & vulnerability discovery | ✅ Deployed |
-| 📝 **SQL Injection Simulator** | Controlled web vulnerability practice environment | ✅ Deployed |
-| 🖥️ **Snake Terminal Game** | Terminal-based Python snake game | ✅ Deployed |
+| 🐉 **[B0LA-HUNT3R](https://github.com/juraijmughal378-png/b0la-hunt3r)** | My flagship build — it reports a BOLA bug only when it can prove one account actually read another account's private data. [DOI](https://doi.org/10.5281/zenodo.24779286) | 🚧 In Development |
+| 🛡️ **[HTTP Auditor Ultra](https://github.com/juraijmughal378-png/http-auditor-ultra)** | The auditor I run on real checks — headers, TLS, cookies, CORS and known CVEs, with the report written for you. v5.3.0. [DOI](https://doi.org/10.5281/zenodo.24779166) | ✅ Deployed |
+| 🔍 **[Recon Toolkit](https://github.com/juraijmughal378-png/recon-toolkit)** | Automates the slow first hour of recon — subdomains, ports, tech fingerprinting and OSINT in one pass. v2.0.0. [DOI](https://doi.org/10.5281/zenodo.24779229) | ✅ Deployed |
+| 🔐 **Student Management System** | A student records system in Python with a web front end — my first full project | ✅ Deployed |
+| 🧠 **Adaptive Security Analyzer** | Experiments with spotting abnormal behaviour and scoring how a system responds | ✅ Deployed |
+| 🌐 **Network Enumeration Tool** | Scans a network and lists live hosts, open ports and running services | ✅ Deployed |
+| 📝 **SQL Injection Simulator** | A deliberately vulnerable practice app for learning SQL injection safely | ✅ Deployed |
+| 🖥️ **Snake Terminal Game** | Snake in the terminal, written in Python just for fun | ✅ Deployed |
 
 ---
 
 ## `> skill --scan --output=visual`
 
 ```
-╔══════════════════════════════════════════════════════════╗
-║                    CORE SKILLS                           ║
-╠══════════════════════════════════════════════════════════╣
-║  Web App Pentesting  ████████████████████░░░░  80%       ║
-║  API Security        ████████████████████░░░░  80%       ║
-║  Vuln Assessment     ████████████████████░░░░  80%       ║
-║  Python              ████████████████████░░░░  80%       ║
-║  OSINT & Recon       ██████████████████░░░░░░  75%       ║
-║  Digital Forensics   █████████████████░░░░░░░  70%       ║
-║  Linux               █████████████████░░░░░░░  70%       ║
-║  C++                 ██████████████░░░░░░░░░░  60%       ║
-╠══════════════════════════════════════════════════════════╣
-║  FOCUS: Web & API security - proof with every finding    ║
-╚══════════════════════════════════════════════════════════╝
+WHAT I WORK WITH
+
+Web & API security : OWASP Top 10, BOLA / IDOR, broken auth, JWT issues
+Testing tools      : Burp Suite, Nmap, Metasploit, Wireshark, SQLMap
+Recon & OSINT      : Subdomain enumeration, Shodan, theHarvester
+Digital forensics  : Autopsy, NetworkMiner, JADX
+Languages          : Python, Go, C++, Bash
 ```
 
 ---
