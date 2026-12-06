@@ -18,6 +18,14 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           games: 'breakout,pacman,galaga,bomberman'
+      - name: mirror stats cards into dist
+        run: |
+          mkdir -p dist
+          for pair in "stats-card.svg|https://github-readme-stats.shion.dev/api?username=juraijmughal378-png&show_icons=true&hide_border=true&border_radius=10&bg_color=0A0A0A&title_color=D4AF37&icon_color=D4AF37&text_color=D6D6D6" "streak-card.svg|https://github-readme-streak-stats.herokuapp.com?user=juraijmughal378-png&hide_border=true&border_radius=10&background=0A0A0A&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&currStreakNum=D4AF37&sideNums=FFFFFF&sideLabels=D6D6D6&dates=9E9E9E" "langs-card.svg|https://github-readme-stats.shion.dev/api/top-langs/?username=juraijmughal378-png&layout=compact&hide_border=true&border_radius=10&bg_color=0A0A0A&title_color=D4AF37&text_color=D6D6D6" "trophy-card.svg|https://github-trophies.vercel.app/?username=juraijmughal378-png&theme=darkhub&column=7&margin-w=10&no-bg=true&no-frame=true"; do
+            f="${pair%%|*}"; u="${pair#*|}"
+            curl -fsSL "https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/$f" -o "dist/$f" || true
+            curl -fsSL "$u" -o "dist/$f.new" && mv "dist/$f.new" "dist/$f" || rm -f "dist/$f.new"
+          done
       - name: push SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
