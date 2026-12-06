@@ -106,7 +106,9 @@ class Dr4g0nJ:
 
 ---
 
-## `> cat breach_log.txt`
+<p align="center">
+  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/title-breach.svg" width="100%"/>
+</p>
 
 > 🏴 **Lab & CTF operations log** — practice environments only (Cyberster internship labs and CTF ranges).
 
@@ -244,7 +246,9 @@ cpp               working   ████████████░░░░░�
 
 ---
 
-## `> launch game.exe`
+<p align="center">
+  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/title-games.svg" width="100%"/>
+</p>
 
 ```
 ╔══════════════════════════════════════════════════════════════╗
