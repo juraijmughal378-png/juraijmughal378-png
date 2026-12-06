@@ -64,10 +64,6 @@ Hi, I'm **Juraij Sadaqat** — a web application penetration tester and bug boun
 [0m
 ```
 
-```
-dr4g0n@kali:~$ echo $MOTTO
-Hunt the monsters, become the dragon.
-```
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/divider-gold.svg" width="100%"/>
