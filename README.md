@@ -37,7 +37,8 @@ Hi, I'm **Juraij Sadaqat** — a web application penetration tester and bug boun
   <img src="https://komarev.com/ghpvc/?username=juraijmughal378-png&color=FFD700&style=for-the-badge&label=PROFILE+VIEWS"/>
 </p>
 
-```
+```ansi
+[32m
 ╔══════════════════════════════════════════════════════════════════╗
 ║  [ SESSION ESTABLISHED ]                                         ║
 ╠══════════════════════════════════════════════════════════════════╣
@@ -60,6 +61,7 @@ Hi, I'm **Juraij Sadaqat** — a web application penetration tester and bug boun
 ║  > LOCATION : Muzaffarabad, PK                                   ║
 ║                                                                  ║
 ╚══════════════════════════════════════════════════════════════════╝
+[0m
 ```
 
 ```
