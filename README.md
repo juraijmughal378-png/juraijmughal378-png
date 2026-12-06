@@ -225,10 +225,10 @@ cpp               working   ████████████░░░░░�
 </tr><tr>
 <td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Forensics.png" width="220" height="220"/><br/><sub>Forensics</sub></td>
 <td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Ai.png" width="220" height="220"/><br/><sub>AI</sub></td>
-<td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Moderan%20AI.png" width="220" height="220"/><br/><sub>Modern AI</sub></td>
+<td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Modern%20AI.png" width="220" height="220"/><br/><sub>Modern AI</sub></td>
 <td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Investigation.png" width="220" height="220"/><br/><sub>Investigation</sub></td>
 </tr><tr>
-<td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Penteration%20Lab.png" width="220" height="220"/><br/><sub>Pentration Lab</sub></td>
+<td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Penetration%20Lab.png" width="220" height="220"/><br/><sub>Penetration Lab</sub></td>
 <td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Biohacking%20Essential.jpg" width="220" height="220"/><br/><sub>Biohacking</sub></td>
 <td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/SQL%20Injection.jpeg" width="220" height="220"/><br/><sub>SQL Injection</sub></td>
 <td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Workshop.jpeg" width="220" height="220"/><br/><sub>Workshop</sub></td>
@@ -282,12 +282,12 @@ cpp               working   ████████████░░░░░�
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=juraijmughal378-png&show_icons=true&hide_border=true&border_radius=10&bg_color=0A0A0A&title_color=D4AF37&icon_color=D4AF37&text_color=D6D6D6" width="48%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=juraijmughal378-png&hide_border=true&border_radius=10&background=0A0A0A&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&currStreakNum=D4AF37&sideNums=FFFFFF&sideLabels=D6D6D6&dates=9E9E9E" width="48%"/>
+  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/stats-card.svg" width="48%"/>
+  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/streak-card.svg" width="48%"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=juraijmughal378-png&layout=compact&hide_border=true&border_radius=10&bg_color=0A0A0A&title_color=D4AF37&text_color=D6D6D6" width="40%"/>
+  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/langs-card.svg" width="40%"/>
 </p>
 
 <p align="center">
@@ -303,7 +303,7 @@ cpp               working   ████████████░░░░░�
 ## `> trophies --display`
 
 <p align="center">
-  <img src="https://github-trophies.vercel.app/?username=juraijmughal378-png&theme=darkhub&column=7&margin-w=10&no-bg=true&no-frame=true"/>
+  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/output/trophy-card.svg"/>
 </p>
 
 ---
