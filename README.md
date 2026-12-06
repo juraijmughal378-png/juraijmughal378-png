@@ -37,54 +37,67 @@ Hi, I'm **Juraij Sadaqat** — a web application penetration tester and bug boun
   <img src="https://komarev.com/ghpvc/?username=juraijmughal378-png&color=FFD700&style=for-the-badge&label=PROFILE+VIEWS"/>
 </p>
 
----
+```
+╔══════════════════════════════════════════════════════════════════╗
+║  [ SESSION ESTABLISHED ]                                         ║
+╠══════════════════════════════════════════════════════════════════╣
+║                                                                  ║
+║                ██╗██╗   ██╗██████╗  █████╗ ██╗     ██╗           ║
+║                ██║██║   ██║██╔══██╗██╔══██╗██║     ██║           ║
+║                ██║██║   ██║██████╔╝███████║██║     ██║           ║
+║           ██   ██║██║   ██║██╔══██╗██╔══██║██║██   ██║           ║
+║           ╚█████╔╝╚██████╔╝██║  ██║██║  ██║██║╚█████╔╝           ║
+║            ╚════╝  ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝ ╚════╝            ║
+║                                                                  ║
+║          // WEB & API SECURITY  //  PROOF BEFORE FINDINGS        ║
+║                                                                  ║
+╠══════════════════════════════════════════════════════════════════╣
+║  > IDENTITY : Juraij Sadaqat                                     ║
+║  > ALIAS    : Dr4g0n J                                           ║
+║  > ROLE     : Web Application Penetration Tester                 ║
+║  > STATUS   : [ONLINE] Open to freelance engagements             ║
+║  > SCOPE    : Authorized targets only - written RoE first        ║
+║  > LOCATION : Muzaffarabad, PK                                   ║
+║                                                                  ║
+╚══════════════════════════════════════════════════════════════════╝
+```
 
 ```
-╔═══════════════════════════════════════════════════════════════════╗
-║                                                                   ║
-║    ░░░░░██╗██╗   ██╗██████╗  █████╗ ██╗     ██╗░░░░░            ║
-║    ░░░░░██║██║   ██║██╔══██╗██╔══██╗██║     ██║░░░░░            ║
-║    ░░░░░██║██║   ██║██████╔╝███████║██║     ██║░░░░░            ║
-║    ██╗░░██║██║   ██║██╔══██╗██╔══██║██║     ██║░░██╗            ║
-║    ╚█████╔╝╚██████╔╝██║  ██║██║  ██║███████╗███████║            ║
-║    ░╚════╝  ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚══════╝            ║
-║                                                                   ║
-║      > IDENTITY  : Juraij Sadaqat                                ║
-║      > ALIAS     : Dr4g0n J                                      ║
-║      > ROLE      : Web Application Penetration Tester            ║
-║      > STATUS    : Open to freelance projects                   ║
-║      > LOCATION  : Pakistan 🇵🇰                                  ║
-║                                                                   ║
-╚═══════════════════════════════════════════════════════════════════╝
+dr4g0n@kali:~$ echo $MOTTO
+Hunt the monsters, become the dragon.
 ```
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/divider-gold.svg" width="100%"/>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/title-whoami.svg" width="100%"/>
-</p>
+## `dr4g0n@kali:~$ whoami`
 
 ```python
-class JuraijSadaqat:
-    """Web application penetration tester - proof before findings."""
+class Dr4g0nJ:
+    """Web application penetration tester. No proof, no finding."""
 
     def __init__(self):
         self.name       = "Juraij Sadaqat"
+        self.alias      = "Dr4g0n J"
         self.role       = "Web Application Penetration Tester"
         self.focus      = ["OWASP Top 10", "API Security", "BOLA / IDOR"]
         self.background = "Red Team Intern @ Cyberster (Mar-May 2026)"
         self.location   = "Muzaffarabad, Pakistan"
         self.email      = "juraijmughal378@gmail.com"
         self.toolkit    = ["Burp Suite", "Nmap", "Wireshark", "Python", "Go"]
-        self.motto      = "Hunt the monsters, become the dragon."
+
+    def methodology(self):
+        return ["recon", "map", "test", "prove", "report"]
+
+    def rules_of_engagement(self):
+        return "Written scope or it does not happen."
 
     def current_work(self):
-        return "Building B0LA-HUNT3R - it reports only verified findings"
+        return "Building B0LA-HUNT3R - reports only verified findings"
 
     def availability(self):
-        return "Open to freelance penetration testing projects"
+        return "[ONLINE] Open to freelance penetration testing projects"
 ```
 
 ---
@@ -111,47 +124,51 @@ class JuraijSadaqat:
   <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/divider-gold.svg" width="100%"/>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/title-projects.svg" width="100%"/>
-</p>
+## `dr4g0n@kali:~$ ls -la ~/projects`
 
-| 🗂️ Project | 📄 Description | 🔰 Status |
+```
+[*] FLAGSHIP : B0LA-HUNT3R - no proof, no finding.
+[*] WORKFLOW : recon-toolkit -> http-auditor-ultra -> b0la-hunt3r
+                  map            audit the basics       prove BOLA
+```
+
+| Tool | What it does | Status |
 |---|---|---|
-| 🐉 **[B0LA-HUNT3R](https://github.com/juraijmughal378-png/b0la-hunt3r)** | My flagship build — it reports a BOLA bug only when it can prove one account actually read another account's private data. [DOI](https://doi.org/10.5281/zenodo.24779286) | 🚧 In Development |
-| 🛡️ **[HTTP Auditor Ultra](https://github.com/juraijmughal378-png/http-auditor-ultra)** | The auditor I run on real checks — headers, TLS, cookies, CORS and known CVEs, with the report written for you. v5.3.0. [DOI](https://doi.org/10.5281/zenodo.24779166) | ✅ Deployed |
-| 🔍 **[Recon Toolkit](https://github.com/juraijmughal378-png/recon-toolkit)** | Automates the slow first hour of recon — subdomains, ports, tech fingerprinting and OSINT in one pass. v2.0.0. [DOI](https://doi.org/10.5281/zenodo.24779229) | ✅ Deployed |
-| 🔐 **Student Management System** | A student records system in Python with a web front end — my first full project | ✅ Deployed |
-| 🧠 **Adaptive Security Analyzer** | Experiments with spotting abnormal behaviour and scoring how a system responds | ✅ Deployed |
-| 🌐 **Network Enumeration Tool** | Scans a network and lists live hosts, open ports and running services | ✅ Deployed |
-| 📝 **SQL Injection Simulator** | A deliberately vulnerable practice app for learning SQL injection safely | ✅ Deployed |
-| 🖥️ **Snake Terminal Game** | Snake in the terminal, written in Python just for fun | ✅ Deployed |
+| 🐉 [**B0LA-HUNT3R**](https://github.com/juraijmughal378-png/b0la-hunt3r) | Flagship. Reports a BOLA bug **only** when it can prove one account read another account's private data. [DOI](https://doi.org/10.5281/zenodo.24779286) | 🟡 `BUILDING` |
+| 🛡️ [**HTTP Auditor Ultra**](https://github.com/juraijmughal378-png/http-auditor-ultra) | Audits headers, TLS, cookies, CORS and known CVEs, then writes the report for you. `v5.3.0` [DOI](https://doi.org/10.5281/zenodo.24779166) | 🟢 `LIVE` |
+| 🔍 [**Recon Toolkit**](https://github.com/juraijmughal378-png/recon-toolkit) | The slow first hour of recon in one pass: subdomains, ports, tech fingerprinting, OSINT. `v2.0.0` [DOI](https://doi.org/10.5281/zenodo.24779229) | 🟢 `LIVE` |
+| 🔐 [Student Management System](https://github.com/juraijmughal378-png/Student-management-system) | Student records management. My first full project. | 🟢 `LIVE` |
+| 🧠 Adaptive Security Analyzer | Spots abnormal behaviour and scores how a system responds. | 🟢 `LIVE` |
+| 🌐 Network Enumeration Tool | Finds live hosts, open ports and running services. | 🟢 `LIVE` |
+| 📝 SQL Injection Simulator | Deliberately vulnerable practice app for learning SQLi safely. Local lab only. | 🟢 `LIVE` |
+| 🖥️ Snake Terminal Game | Snake in the terminal. Python, just for fun. | 🟢 `LIVE` |
+
+```
+[!] All tools are for authorized testing only: your own systems,
+    or targets where you hold written permission.
+```
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/divider-gold.svg" width="100%"/>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/title-skills.svg" width="100%"/>
-</p>
+## `dr4g0n@kali:~$ skillscan --target dr4g0n`
 
 ```
-╔══════════════════════════════════════════════════════════╗
-║                    CORE SKILLS                           ║
-╠══════════════════════════════════════════════════════════╣
-║  Web App Pentesting  ████████████████████░░░░  80%  🌐    ║
-║  API Security        ████████████████████░░░░  80%  🔌    ║
-║  Vuln Assessment     ████████████████████░░░░  80%  🔍    ║
-║  Python              ████████████████████░░░░  80%  🐍    ║
-║  OSINT & Recon       ██████████████████░░░░░░  75%  🕵️   ║
-║  Digital Forensics   █████████████████░░░░░░░  70%  🧪    ║
-║  Linux               █████████████████░░░░░░░  70%  🐧    ║
-║  C++                 ██████████████░░░░░░░░░░  60%  💻    ║
-╠══════════════════════════════════════════════════════════╣
-║  FOCUS: Web & API security - proof with every finding    ║
-╚══════════════════════════════════════════════════════════╝
-```
+SKILL             STATE     LEVEL
+------------------------------------------------------
+web-app-pentest   core      ████████████████░░░░  80%
+api-security      core      ████████████████░░░░  80%
+vuln-assessment   core      ████████████████░░░░  80%
+python            core      ████████████████░░░░  80%
+osint-recon       solid     ███████████████░░░░░  75%
+forensics         solid     ██████████████░░░░░░  70%
+linux             solid     ██████████████░░░░░░  70%
+cpp               working   ████████████░░░░░░░░  60%
 
----
+# levels are self-assessed. evidence lives in ~/projects
+# scan complete: 8 skills detected
+```
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/title-toolkit.svg" width="100%"/>
