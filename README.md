@@ -77,7 +77,9 @@ Hunt the monsters, become the dragon.
   <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/title-whoami.svg" width="100%"/>
 </p>
 
-## `dr4g0n@kali:~$ whoami`
+```ansi
+[31mdr4g0n@kali[0m:[34m~[0m$ whoami
+```
 
 ```python
 class Dr4g0nJ:
@@ -136,7 +138,9 @@ class Dr4g0nJ:
   <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/title-projects.svg" width="100%"/>
 </p>
 
-## `dr4g0n@kali:~$ ls -la ~/projects`
+```ansi
+[31mdr4g0n@kali[0m:[34m~[0m$ ls -la ~/projects
+```
 
 ```
 [*] FLAGSHIP : B0LA-HUNT3R - no proof, no finding.
@@ -168,7 +172,9 @@ class Dr4g0nJ:
   <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/title-skills.svg" width="100%"/>
 </p>
 
-## `dr4g0n@kali:~$ skillscan --target dr4g0n`
+```ansi
+[31mdr4g0n@kali[0m:[34m~[0m$ skillscan --target dr4g0n
+```
 
 ```
 SKILL             STATE     LEVEL
