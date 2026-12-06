@@ -71,6 +71,10 @@ Hunt the monsters, become the dragon.
   <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/divider-gold.svg" width="100%"/>
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/title-whoami.svg" width="100%"/>
+</p>
+
 ## `dr4g0n@kali:~$ whoami`
 
 ```python
@@ -124,6 +128,10 @@ class Dr4g0nJ:
   <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/divider-gold.svg" width="100%"/>
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/title-projects.svg" width="100%"/>
+</p>
+
 ## `dr4g0n@kali:~$ ls -la ~/projects`
 
 ```
@@ -150,6 +158,10 @@ class Dr4g0nJ:
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/divider-gold.svg" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/assets/svg/title-skills.svg" width="100%"/>
 </p>
 
 ## `dr4g0n@kali:~$ skillscan --target dr4g0n`
