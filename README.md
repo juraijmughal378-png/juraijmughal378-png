@@ -224,7 +224,6 @@ cpp               working   ████████████░░░░░�
 <td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Ethical%20Hacking.png" width="220" height="220"/><br/><sub>Ethical Hacking</sub></td>
 </tr><tr>
 <td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Forensics.png" width="220" height="220"/><br/><sub>Forensics</sub></td>
-<td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Ai.png" width="220" height="220"/><br/><sub>AI</sub></td>
 <td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Modern%20AI.png" width="220" height="220"/><br/><sub>Modern AI</sub></td>
 <td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Investigation.png" width="220" height="220"/><br/><sub>Investigation</sub></td>
 </tr><tr>
