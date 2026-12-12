@@ -232,6 +232,8 @@ cpp               working   ████████████░░░░░�
 <td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Biohacking%20Essential.jpg" width="220" height="220"/><br/><sub>Biohacking</sub></td>
 <td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/SQL%20Injection.jpeg" width="220" height="220"/><br/><sub>SQL Injection</sub></td>
 <td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Workshop.jpeg" width="220" height="220"/><br/><sub>Workshop</sub></td>
+</tr><tr>
+<td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Cyberster%20Plus.png" width="220" height="220"/><br/><sub>Cyberster Plus</sub></td>
 </tr></table>
 </div>
 
