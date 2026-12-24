@@ -147,6 +147,7 @@ class Dr4g0nJ:
 | Tool | What it does | Status |
 |---|---|---|
 | 🐉 [**B0LA-HUNT3R**](https://github.com/juraijmughal378-png/b0la-hunt3r) | Flagship. Reports a BOLA bug **only** when it can prove one account read another account's private data. [DOI](https://doi.org/10.5281/zenodo.24779286) | 🟡 `BUILDING` |
+| 🤖 [**MCP-HUNT3R**](https://github.com/juraijmughal378-png/mcp-hunt3r) | Verification-first MCP security scanner: tool poisoning, rug pulls, toxic flows. `v1.0.0`, 139 tests, 136-case benchmark. | 🟢 `LIVE` |
 | 🛡️ [**HTTP Auditor Ultra**](https://github.com/juraijmughal378-png/http-auditor-ultra) | Audits headers, TLS, cookies, CORS and known CVEs, then writes the report for you. `v5.3.0` [DOI](https://doi.org/10.5281/zenodo.24779166) | 🟢 `LIVE` |
 | 🔍 [**Recon Toolkit**](https://github.com/juraijmughal378-png/recon-toolkit) | The slow first hour of recon in one pass: subdomains, ports, tech fingerprinting, OSINT. `v2.0.0` [DOI](https://doi.org/10.5281/zenodo.24779229) | 🟢 `LIVE` |
 | 🔐 [Student Management System](https://github.com/juraijmughal378-png/Student-management-system) | Student records management. My first full project. | 🟢 `LIVE` |
@@ -224,14 +225,14 @@ cpp               working   ████████████░░░░░�
 <td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Ethical%20Hacking.png" width="220" height="220"/><br/><sub>Ethical Hacking</sub></td>
 </tr><tr>
 <td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Forensics.png" width="220" height="220"/><br/><sub>Forensics</sub></td>
+<td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Ai.png" width="220" height="220"/><br/><sub>AI</sub></td>
 <td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Modern%20AI.png" width="220" height="220"/><br/><sub>Modern AI</sub></td>
 <td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Investigation.png" width="220" height="220"/><br/><sub>Investigation</sub></td>
-<td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Penetration%20Lab.png" width="220" height="220"/><br/><sub>Penetration Lab</sub></td>
 </tr><tr>
+<td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Penetration%20Lab.png" width="220" height="220"/><br/><sub>Penetration Lab</sub></td>
 <td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Biohacking%20Essential.jpg" width="220" height="220"/><br/><sub>Biohacking</sub></td>
 <td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/SQL%20Injection.jpeg" width="220" height="220"/><br/><sub>SQL Injection</sub></td>
 <td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Workshop.jpeg" width="220" height="220"/><br/><sub>Workshop</sub></td>
-<td align="center"><img src="https://raw.githubusercontent.com/juraijmughal378-png/juraijmughal378-png/main/Cyberster%20Plus.png" width="220" height="220"/><br/><sub>Cyberster Plus</sub></td>
 </tr></table>
 </div>
 
